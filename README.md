@@ -143,3 +143,6 @@ Developed for DEHN Servus AI Summer Hackathon 2025.
 Competition submission for DEHN Servus AI Challenge 2 by Team Autonohmers.
 # servus_ai
 Similarity search - ASP programming
+
+<img width="1337" height="864" alt="image" src="https://github.com/user-attachments/assets/47d96396-244c-4ae0-94b5-b1db96c830e1" />
+
