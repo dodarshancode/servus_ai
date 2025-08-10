@@ -1,5 +1,5 @@
 # DEHN Servus AI - Hybrid Retrieval System for Technical Components
-
+# Code submitted by Team Autonohmers
 ## Competition Submission
 
 This is a production-ready hybrid retrieval system designed for the DEHN Servus AI Summer Hackathon 2025 - Challenge 2. The system combines multiple AI approaches to provide intelligent recommendations for industrial automation components.
@@ -140,6 +140,6 @@ Developed for DEHN Servus AI Summer Hackathon 2025.
 
 ## Authors
 
-Competition submission for DEHN Servus AI Challenge 2.
+Competition submission for DEHN Servus AI Challenge 2 by Team Autonohmers.
 # servus_ai
 Similarity search - ASP programming
