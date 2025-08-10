@@ -1,0 +1,1021 @@
+{
+  "building_blocks": [
+    {
+      "serial_number": "200000",
+      "component_name": "KR 6 R900-2",
+      "category": "robot",
+      "manufacturer": "KUKA",
+      "type": "KR 6 R900-2",
+      "properties": {
+        "Load capacity [kg]": "6.00",
+        "Range [mm]": "900",
+        "Net weight [kg]": "55"
+      }
+    },
+    {
+      "serial_number": "Construction kit!B4",
+      "component_name": "KR 4 R600",
+      "category": "robot",
+      "manufacturer": "KUKA",
+      "type": "KR 4 R600",
+      "properties": {
+        "Load capacity [kg]": "4.00"
+      }
+    },
+    {
+      "serial_number": "Construction kit!B5",
+      "component_name": "Connection cable KUKA - PLC 10m",
+      "category": "Robot equipment (KUKA)",
+      "manufacturer": "KUKA",
+      "type": "SPP connection cable 10m",
+      "properties": {
+        "Length [m]": "10.00",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200003",
+      "component_name": "Connection cable KUKA - PLC 10m",
+      "category": "Robot equipment (KUKA)",
+      "manufacturer": "KUKA",
+      "type": "SPP connection cable 5m",
+      "properties": {
+        "Length [m]": "5.00",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200004",
+      "component_name": "PROFINET for KUKA",
+      "category": "Robot software (KUKA)",
+      "manufacturer": "KUKA",
+      "type": "KUKA.PRFINET -/S 6.0",
+      "properties": {
+        "protocol": "PROFINET",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200005",
+      "component_name": "KUKA tool control",
+      "category": "Robot software (KUKA)",
+      "manufacturer": "KUKA",
+      "type": "KUKA.GripperSpotTech 5.0",
+      "properties": {
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200006",
+      "component_name": "PLC-KUKA connection package",
+      "category": "Robot equipment (KUKA)",
+      "manufacturer": "KUKA",
+      "type": "unknown",
+      "properties": {
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200007",
+      "component_name": "KUKA main program",
+      "category": "Robot software (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "cell_src",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual"
+      }
+    },
+    {
+      "serial_number": "200008",
+      "component_name": "KUKA_EA_Fred 11 Pal_Rob",
+      "category": "Robot documents (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "Profinet I/O table",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200009",
+      "component_name": "PLC Bib - Evaluate DMC code",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FC Etik Kam DMC",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200010",
+      "component_name": "PLC Bib label type detection",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FC Etik Kam Etik",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200011",
+      "component_name": "SPS Bib - Offset for label",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FC Etik Kam Offset",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200012",
+      "component_name": "PLC Bib - Labeling Rob Data Exchange",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FC Etik Rob data exchange",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200013",
+      "component_name": "Job Label Offset/Determine Offset",
+      "category": "Job (SensoPart)",
+      "manufacturer": "DEHN - ST",
+      "type": "Job label_move",
+      "properties": {
+        "contact person": "KIH/HAC/NBR",
+        "version": "2.8.2.1",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200014",
+      "component_name": "Read job DMC code",
+      "category": "Job (SensoPart)",
+      "manufacturer": "DEHN - ST",
+      "type": "Job DMC_Code read",
+      "properties": {
+        "contact person": "KIH/HAC/NBR",
+        "version": "2.8.2.1",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200015",
+      "component_name": "Detect job label type",
+      "category": "Job (SensoPart)",
+      "manufacturer": "DEHN - ST",
+      "type": "Job_LabelType",
+      "properties": {
+        "contact person": "KIH/HAC/NBR",
+        "version": "2.8.2.1",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200016",
+      "component_name": "Apply label job set",
+      "category": "Job set (SensoPart)",
+      "manufacturer": "DEHN - ST",
+      "type": "Apply job label",
+      "properties": {
+        "contact person": "KIH/HAC/NBR",
+        "version": "2.8.2.1",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200017",
+      "component_name": "SPS Bib - Print Process",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FB Etik Druck",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "No"
+      }
+    },
+    {
+      "serial_number": "200018",
+      "component_name": "SPS Bib - Expiration Camera",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FB Etik Kam",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "No"
+      }
+    },
+    {
+      "serial_number": "200019",
+      "component_name": "PLC Bib - Communication Robot",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FB Etik Rob control, FB Etik Rob handshake, FB Etik Rob job_select",
+      "properties": {
+        "contact person": "KIH/THP/NBR/...",
+        "version": "V18 Update 3",
+        "Library compliance": "No"
+      }
+    },
+    {
+      "serial_number": "200020",
+      "component_name": "Kuka Fkt - Production Plant",
+      "category": "Robot program (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "Editing programs()",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200021",
+      "component_name": "Kuka Fkt - Pick up label (Topex)",
+      "category": "Robot program (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "UP_Abhol_Topex()",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200022",
+      "component_name": "Kuka Fkt - Align/apply label (Topex)",
+      "category": "Robot program (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "UP_Einleg_DT()",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200023",
+      "component_name": "Kuka Fkt - Brush on label (Topex)",
+      "category": "Robot program (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "UP_Brush()",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200024",
+      "component_name": "Kuka Fkt - Automatic Home Travel",
+      "category": "Robot program (KUKA)",
+      "manufacturer": "DEHN - ST",
+      "type": "MoveHome(nHome:IN)",
+      "properties": {
+        "contact person": "KIH/DAA",
+        "software": "WorkVisual",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200025",
+      "component_name": "SIEMENS CPU",
+      "category": "Hardware PLC",
+      "manufacturer": "SIEMENS",
+      "type": "CPU 1516-3 PN/DP",
+      "properties": {
+        "protocol": "PROFINET",
+        "software": "Siemens TIA Portal",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200026",
+      "component_name": "SENSOPART camera",
+      "category": "Vision sensors",
+      "manufacturer": "SENSOPART",
+      "type": "V 20 C Allround",
+      "properties": {
+        "Scope": "professional",
+        "version": "2.10.1.4",
+        "Light color": "White"
+      }
+    },
+    {
+      "serial_number": "200027",
+      "component_name": "TOPEX printer",
+      "category": "label printer",
+      "manufacturer": "TOPEX",
+      "type": "TOPEX 7200/7250 ZEBRA driver",
+      "properties": {
+        "contact person": "ZEA/NBR",
+        "version": "7200/7250",
+        "-": "Yes"
+      }
+    },
+    {
+      "serial_number": "200028",
+      "component_name": "NL Config - SPS_TCP/IP_NiceLabel",
+      "category": "NiceLabel",
+      "manufacturer": "Loftware",
+      "type": "SPS_TCP/IP_FRED",
+      "properties": {
+        "contact person": "ZEA/NBR/LWA",
+        "Driver version": "V10.5",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200029",
+      "component_name": "PLC-Bib - communication block PS - PLC",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN-ST",
+      "type": "FB PS_COM",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200030",
+      "component_name": "COM PS data type for read job",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "DEHN-ST",
+      "type": "type Read_Job",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200031",
+      "component_name": "COM PS data type for PLC status",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "DEHN-ST",
+      "type": "type Read Status_SPS",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200032",
+      "component_name": "COM PS data type for reading test characteristics",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "DEHN-ST",
+      "type": "type Read_Test_Characteristics",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200033",
+      "component_name": "COM PS data type for status PS",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "DEHN-ST",
+      "type": "type Write_Status_PS",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200034",
+      "component_name": "COM PS data block",
+      "category": "PLC data block (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "DB Station_PS",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200035",
+      "component_name": "Static test procedure",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "DEHN - ST",
+      "type": "FB Pruef_stat",
+      "properties": {
+        "contact person": "NBR/JWA",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200036",
+      "component_name": "Construction of static test station...",
+      "category": "unknown",
+      "manufacturer": "unknown",
+      "type": "unknown",
+      "properties": {}
+    },
+    {
+      "serial_number": "200039",
+      "component_name": "Contacting test object",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "type": "Test system",
+      "properties": {
+        "contact person": "DEHN PT"
+      }
+    },
+    {
+      "serial_number": "200040",
+      "component_name": "Hardware PS",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "type": "Test system",
+      "properties": {
+        "contact person": "DEHN PT"
+      }
+    },
+    {
+      "serial_number": "200041",
+      "component_name": "Compare PC DMC code, DMC reader type?",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "type": "Tester Control",
+      "properties": {
+        "contact person": "AW/JWA"
+      }
+    },
+    {
+      "serial_number": "Construction kit!B3",
+      "component_name": "PC payslip comparison",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "type": "Tester Control",
+      "properties": {
+        "contact person": "AW/JWA"
+      }
+    },
+    {
+      "serial_number": "200043",
+      "component_name": "PC overall assessment (DMC+characteristics)",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "type": "Tester Control",
+      "properties": {
+        "contact person": "AW/JWA"
+      }
+    },
+    {
+      "serial_number": "200032",
+      "component_name": "UR10e",
+      "category": "robot",
+      "manufacturer": "Universal Robots",
+      "type": "UR10e",
+      "properties": {
+        "Load capacity [kg]": "12.5",
+        "Range [mm]": "1300",
+        "Net weight [kg]": "33.5"
+      }
+    },
+    {
+      "serial_number": "200033",
+      "component_name": "SENSOPART Robotic Camera",
+      "category": "Vision sensors",
+      "manufacturer": "SENSOPART",
+      "type": "V20-RO-P3-W-N-M2-L",
+      "properties": {
+        "Scope": "professional",
+        "resolution": "V20",
+        "Light color": "White"
+      }
+    },
+    {
+      "serial_number": "200034",
+      "component_name": "PN interface PLC-UR",
+      "category": "interface",
+      "manufacturer": "SIEMENS",
+      "type": "PROFINET",
+      "properties": {
+        "protocol": "PROFINET",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200035",
+      "component_name": "UR Job - Depalletizing",
+      "category": "Job (UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Job_13_Haube_absammeln",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200036",
+      "component_name": "UR Job - Gripper pick-up/placement",
+      "category": "Job (UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Job_21_vacuum_hoods_pickup",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200037",
+      "component_name": "UR Job - Crate Handling",
+      "category": "Job (UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Job_04_Get_a_full_box",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200038",
+      "component_name": "UR Job - Component Storage",
+      "category": "Job (UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Job_04_Get_a_full_box",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200039",
+      "component_name": "UR Macro - Camera-guided component removal",
+      "category": "Macro(UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Grab_With_Camera.script",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200040",
+      "component_name": "UR Macro - Depalletizing via interpolation",
+      "category": "Macro(UR)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Depalletizing.script",
+      "properties": {
+        "contact person": "REZ"
+      }
+    },
+    {
+      "serial_number": "200041",
+      "component_name": "Sensopart Job - 4TE hood",
+      "category": "Job (SensoPart)",
+      "manufacturer": "DEHN - REZ",
+      "type": "Job 4TE_Haube",
+      "properties": {
+        "contact person": "REZ",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "Construction kit!B3",
+      "component_name": "SIEMENS CPU",
+      "category": "Hardware PLC",
+      "manufacturer": "SIEMENS",
+      "type": "CPU 1515-2 PN",
+      "properties": {
+        "contact person": "KIH",
+        "-": "-"
+      }
+    },
+    {
+      "serial_number": "200043",
+      "component_name": "UR_5_T20_BitRegisters",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "type UR Output/Input Register",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "Construction kit!B5",
+      "component_name": "UR_6_T20_IntRegisters",
+      "category": "PLC data type (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "type UR Output/Input Register",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200031",
+      "component_name": "DB Rob Info",
+      "category": "PLC data block (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "DB Rob Info",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200032",
+      "component_name": "DB Rob Inputs",
+      "category": "PLC data block (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "DB Rob Inputs",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200033",
+      "component_name": "DB Rob Outputs",
+      "category": "PLC data block (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "DB Rob Outputs",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200034",
+      "component_name": "FC Rob Data Push",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "FC Rob Data Push",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200035",
+      "component_name": "Determine FB heights",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "Determine FB heights",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200036",
+      "component_name": "FB Rob control",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "FB Rob control",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200037",
+      "component_name": "FB Rob Handshake",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "FB Rob Handshake",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    },
+    {
+      "serial_number": "200038",
+      "component_name": "FB Rob Job ausw",
+      "category": "PLC module (SIEMENS)",
+      "manufacturer": "SIEMENS",
+      "type": "FB Rob Job ausw",
+      "properties": {
+        "contact person": "THP",
+        "version": "V18 Update 3",
+        "Library compliance": "Yes"
+      }
+    }
+  ],
+  "solutions": [
+    {
+      "process_number": 100000,
+      "process_name": "Apply label",
+      "process_type": "Main process",
+      "feature_classes": [
+        "Press",
+        "Correct",
+        "Apply"
+      ],
+      "boundary_conditions": [
+        "Full automation",
+        "Label size 50x30"
+      ],
+      "links_process": "100001 - 100006",
+      "links_module": "Construction kit"
+    },
+    {
+      "process_number": 100001,
+      "process_name": "Print and provide label",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Press",
+        "Provide"
+      ],
+      "boundary_conditions": [],
+      "links_process": "100000",
+      "links_module": "Construction kit"
+    },
+    {
+      "process_number": 100002,
+      "process_name": "Pick up and manipulate the label",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Manipulate",
+        "Grab"
+      ],
+      "boundary_conditions": [],
+      "links_process": "100000",
+      "links_module": "Construction kit"
+    },
+    {
+      "process_number": 100003,
+      "process_name": "Determine offset",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Control",
+        "Recognize"
+      ],
+      "boundary_conditions": [],
+      "links_process": "100000",
+      "links_module": ""
+    },
+    {
+      "process_number": 100004,
+      "process_name": "Correct position",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Correct",
+        "-"
+      ],
+      "boundary_conditions": [],
+      "links_process": "100000",
+      "links_module": ""
+    },
+    {
+      "process_number": 100005,
+      "process_name": "Apply label",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Grab",
+        "Apply"
+      ],
+      "boundary_conditions": [],
+      "links_process": "100000",
+      "links_module": ""
+    },
+    {
+      "process_number": 100006,
+      "process_name": "Read DMC code",
+      "process_type": "Sub-process",
+      "feature_classes": [
+        "Recognize",
+        "Evaluate"
+      ],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100007,
+      "process_name": "Insert plug-in part",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100008,
+      "process_name": "Check component",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100009,
+      "process_name": "Coding pin control",
+      "process_type": "Sub-process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100010,
+      "process_name": "Divider control",
+      "process_type": "Sub-process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100011,
+      "process_name": "Static testing",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100012,
+      "process_name": "Dynamic testing",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100013,
+      "process_name": "Isolation test",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100014,
+      "process_name": "Print test indicators",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100015,
+      "process_name": "Palletizing",
+      "process_type": "Main process",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100016,
+      "process_name": "",
+      "process_type": "",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100017,
+      "process_name": "",
+      "process_type": "",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100018,
+      "process_name": "",
+      "process_type": "",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    },
+    {
+      "process_number": 100019,
+      "process_name": "",
+      "process_type": "",
+      "feature_classes": [],
+      "boundary_conditions": [],
+      "links_process": "",
+      "links_module": ""
+    }
+  ],
+  "feature_mappings": {
+    "Apply": [
+      "robot"
+    ],
+    "Provide": [
+      "2D camera system"
+    ],
+    "Press": [
+      "3D camera system"
+    ],
+    "Control": [
+      "cylinder"
+    ],
+    "Manipulate": [
+      "axis"
+    ],
+    "Recognize": [
+      "Optical sensor"
+    ],
+    "Grab": [
+      "Robot software (KUKA)"
+    ],
+    "User interface": [
+      "Robot program (KUKA)"
+    ],
+    "Function UR": [
+      "Robot equipment (KUKA)"
+    ],
+    "Correct": [
+      "Robot documents (KUKA)"
+    ],
+    "Evaluate": [
+      "PLC module (SIEMENS)"
+    ]
+  },
+  "metadata": {
+    "total_components": 63,
+    "total_solutions": 20,
+    "categories": [
+      "robot",
+      "Robot equipment (KUKA)",
+      "Robot software (KUKA)",
+      "Robot documents (KUKA)",
+      "PLC module (SIEMENS)",
+      "Job (SensoPart)",
+      "Job set (SensoPart)",
+      "Robot program (KUKA)",
+      "Hardware PLC",
+      "Vision sensors",
+      "label printer",
+      "NiceLabel",
+      "PLC data type (SIEMENS)",
+      "PLC data block (SIEMENS)",
+      "Test system",
+      "interface",
+      "Job (UR)",
+      "Macro(UR)"
+    ],
+    "manufacturers": [
+      "KUKA",
+      "DEHN - ST",
+      "SIEMENS",
+      "SENSOPART",
+      "TOPEX",
+      "Loftware",
+      "DEHN-ST",
+      "DEHN - PT",
+      "Universal Robots",
+      "DEHN - REZ"
+    ],
+    "processes": [
+      " Apply label                     ",
+      " Print and provide label         ",
+      " Pick up and manipulate the label",
+      " Determine offset                ",
+      " Correct position                ",
+      " Read DMC code                   ",
+      " Insert plug-in part             ",
+      " Check component                 ",
+      " Coding pin control              ",
+      " Divider control                 ",
+      " Static testing                  ",
+      " Dynamic testing                 ",
+      " Isolation test                  ",
+      " Print test indicators           ",
+      " Palletizing                     ",
+      "                                 "
+    ]
+  }
+}

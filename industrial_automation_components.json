@@ -1,0 +1,85 @@
+{
+  "components": {
+    "robots": [
+      {
+        "id": "200000",
+        "name": "KR 6 R900-2",
+        "category": "robot",
+        "manufacturer": "KUKA",
+        "type": "KR 6 R900-2",
+        "technical_specs": {
+          "load_capacity_kg": 6.0,
+          "range_mm": 900,
+          "net_weight_kg": 55
+        },
+        "use_cases": [
+          "Precision electronics assembly in automation lines",
+          "High-accuracy pick and place operations for small to medium components",
+          "Label application with precise positioning requirements",
+          "Automated adhesive application with consistent path movements",
+          "Quality inspection combined with handling tasks",
+          "Palletizing of lightweight components"
+        ],
+        "description": "A compact 6-axis industrial robot from the KUKA AGILUS series designed for high-speed precision applications. Provides excellent repeatability and is optimized for automation cells where space is limited but precision is essential.",
+        "integration": "Integrates with SIEMENS PLC systems via PROFINET, compatible with vision systems for guided operations.",
+        "processes": [
+          "Apply label",
+          "Pick up and manipulate the label",
+          "Correct position"
+        ]
+      },
+      {
+        "id": "Construction kit!B4",
+        "name": "KR 4 R600",
+        "category": "robot",
+        "manufacturer": "KUKA",
+        "type": "KR 4 R600",
+        "technical_specs": {
+          "load_capacity_kg": 4.0,
+          "range_mm": null,
+          "net_weight_kg": null
+        },
+        "use_cases": [
+          "Ultra-compact automation cells for small component handling",
+          "Precision assembly of small electronic components",
+          "Intricate parts manipulation in confined spaces",
+          "Label application for smaller products",
+          "Quality inspection of small parts",
+          "Detailed work with limited payload requirements"
+        ],
+        "description": "A small KUKA industrial robot with 4kg payload capacity designed for applications requiring high precision in compact spaces. Ideal for electronics manufacturing and small parts handling.",
+        "integration": "Compatible with SIEMENS PLC systems, can be equipped with compact end-effectors for precision tasks.",
+        "processes": [
+          "Pick up and manipulate the label",
+          "Apply label"
+        ]
+      },
+      {
+        "id": "200032",
+        "name": "UR10e",
+        "category": "robot",
+        "manufacturer": "Universal Robots",
+        "type": "UR10e",
+        "technical_specs": {
+          "load_capacity_kg": 12.5,
+          "range_mm": 1300,
+          "net_weight_kg": 33.5
+        },
+        "use_cases": [
+          "Collaborative automation where humans and robots share workspace",
+          "Depalletizing operations for medium-sized components",
+          "Component picking with vision guidance",
+          "Crate and box handling in warehouse automation",
+          "Machine tending with larger components",
+          "Flexible automation of handling tasks without safety fencing"
+        ],
+        "description": "A collaborative robot (cobot) with 10kg payload and 1300mm reach designed for safe human-robot collaboration. Features built-in force sensing and intuitive programming for flexible deployment in various applications.",
+        "integration": "Interfaces with SIEMENS PLCs via PROFINET, supports vision-guided operations through SENSOPART cameras.",
+        "processes": [
+          "Insert plug-in part",
+          "Palletizing"
+        ]
+      }
+    ]
+  }
+}

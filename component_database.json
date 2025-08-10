@@ -1,0 +1,574 @@
+{
+  "metadata": {
+    "title": "Industrial Automation Component Database",
+    "description": "Comprehensive database for DEHN Servus AI Hackathon Challenge 2",
+    "version": "1.0",
+    "created": "2025-08-09",
+    "source": "building_blocks.csv",
+    "purpose": "RAG database for local LLM inference on automation solutions"
+  },
+  "robotics_systems": {
+    "kuka_robots": [
+      {
+        "id": "200000",
+        "name": "KR 6 R900-2",
+        "category": "robot",
+        "manufacturer": "KUKA",
+        "specs": "6kg payload, 900mm reach, 55kg weight",
+        "use_cases": [
+          "Precision electronics assembly",
+          "Pick and place operations",
+          "Label application with positioning",
+          "Automated adhesive application",
+          "Quality inspection with handling"
+        ],
+        "description": "Compact 6-axis industrial robot from KUKA AGILUS series for high-speed precision applications",
+        "integration": "PROFINET with SIEMENS PLC, vision system compatible",
+        "processes": ["Apply label", "Pick up and manipulate", "Correct position"]
+      },
+      {
+        "id": "Construction kit!B4",
+        "name": "KR 4 R600",
+        "category": "robot",
+        "manufacturer": "KUKA",
+        "specs": "4kg payload",
+        "use_cases": [
+          "Small component handling",
+          "Electronics assembly",
+          "Confined space operations",
+          "Label application for small products"
+        ],
+        "description": "Small KUKA robot for high precision in compact spaces",
+        "integration": "SIEMENS PLC compatible, compact end-effectors",
+        "processes": ["Pick up and manipulate", "Apply label"]
+      }
+    ],
+    "universal_robots": [
+      {
+        "id": "200032",
+        "name": "UR10e",
+        "category": "collaborative robot",
+        "manufacturer": "Universal Robots",
+        "specs": "12.5kg payload, 1300mm reach, 33.5kg weight",
+        "use_cases": [
+          "Collaborative automation",
+          "Depalletizing operations",
+          "Vision-guided picking",
+          "Machine tending",
+          "Box handling"
+        ],
+        "description": "Collaborative robot with force sensing for safe human-robot collaboration",
+        "integration": "PROFINET to SIEMENS PLC, SENSOPART vision support",
+        "processes": ["Insert plug-in part", "Palletizing"]
+      }
+    ]
+  },
+  "vision_systems": {
+    "cameras": [
+      {
+        "id": "200026",
+        "name": "SENSOPART V 20 C Allround",
+        "category": "Vision sensor",
+        "manufacturer": "SENSOPART",
+        "specs": "Professional scope, white illumination, v2.10.1.4",
+        "use_cases": [
+          "Label position detection",
+          "DMC code reading",
+          "Quality inspection",
+          "Feature recognition",
+          "Robot guidance"
+        ],
+        "description": "Professional vision sensor for industrial automation with high-resolution imaging",
+        "processes": ["Recognize", "Determine offset", "Read DMC code"]
+      },
+      {
+        "id": "200033",
+        "name": "SENSOPART Robotic Camera",
+        "category": "Vision sensor",
+        "manufacturer": "SENSOPART",
+        "specs": "Professional scope, robot-mounted, white illumination",
+        "use_cases": [
+          "Robot-mounted vision",
+          "Flexible inspection",
+          "Guided picking",
+          "In-motion inspection"
+        ],
+        "description": "Robotic vision sensor for dynamic inspection and guidance",
+        "processes": ["Recognize", "Grab", "Manipulate"]
+      }
+    ],
+    "vision_jobs": [
+      {
+        "id": "200013",
+        "name": "Job label_move",
+        "category": "Vision job",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Determine label positioning offsets",
+        "processes": ["Determine offset"]
+      },
+      {
+        "id": "200014",
+        "name": "Job DMC_Code read",
+        "category": "Vision job",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Read and decode Data Matrix Codes",
+        "processes": ["Read DMC code", "Recognize"]
+      },
+      {
+        "id": "200015",
+        "name": "Job_LabelType",
+        "category": "Vision job",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Identify and classify label types",
+        "processes": ["Recognize", "Control"]
+      },
+      {
+        "id": "200016",
+        "name": "Apply job label",
+        "category": "Vision job set",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Complete vision job set for labeling",
+        "processes": ["Apply label", "Recognize", "Determine offset"]
+      },
+      {
+        "id": "200041",
+        "name": "Job 4TE_Haube",
+        "category": "Vision job",
+        "manufacturer": "DEHN - REZ",
+        "use_case": "4TE hood component detection and inspection",
+        "processes": ["Recognize", "Check component"]
+      }
+    ]
+  },
+  "plc_systems": {
+    "hardware": [
+      {
+        "id": "200025",
+        "name": "CPU 1516-3 PN/DP",
+        "category": "PLC CPU",
+        "manufacturer": "SIEMENS",
+        "specs": "PROFINET and PROFIBUS interfaces, TIA Portal",
+        "use_cases": [
+          "Central automation control",
+          "Process synchronization",
+          "Communication gateway",
+          "Data acquisition"
+        ],
+        "description": "Advanced PLC with multiple interfaces for industrial automation",
+        "processes": ["Control"]
+      },
+      {
+        "id": "Construction kit!B3",
+        "name": "CPU 1515-2 PN",
+        "category": "PLC CPU",
+        "manufacturer": "SIEMENS",
+        "specs": "PROFINET interface",
+        "use_cases": [
+          "Medium-complexity automation",
+          "Robot coordination",
+          "Process monitoring"
+        ],
+        "description": "Mid-range PLC for automation control",
+        "processes": ["Control"]
+      }
+    ],
+    "modules": [
+      {
+        "id": "200009",
+        "name": "FC Etik Kam DMC",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Process DMC codes from camera system",
+        "processes": ["Recognize", "Evaluate", "Read DMC code"]
+      },
+      {
+        "id": "200010",
+        "name": "FC Etik Kam Etik",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Detect and classify label types",
+        "processes": ["Recognize", "Control"]
+      },
+      {
+        "id": "200011",
+        "name": "FC Etik Kam Offset",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Calculate position offsets for labels",
+        "processes": ["Determine offset", "Correct position"]
+      },
+      {
+        "id": "200012",
+        "name": "FC Etik Rob data exchange",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Data exchange between PLC and robot",
+        "processes": ["Control"]
+      },
+      {
+        "id": "200017",
+        "name": "FB Etik Druck",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Control label printing process",
+        "processes": ["Print and provide label"]
+      },
+      {
+        "id": "200018",
+        "name": "FB Etik Kam",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Control camera system for inspection",
+        "processes": ["Recognize", "Determine offset"]
+      },
+      {
+        "id": "200019",
+        "name": "FB Etik Rob control",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Comprehensive robot control from PLC",
+        "processes": ["Control", "Apply label"]
+      },
+      {
+        "id": "200035",
+        "name": "FB Pruef_stat",
+        "category": "PLC module",
+        "manufacturer": "DEHN - ST",
+        "version": "V18 Update 3",
+        "use_case": "Control static electrical testing",
+        "processes": ["Static testing"]
+      }
+    ]
+  },
+  "robot_software": {
+    "kuka_software": [
+      {
+        "id": "200004",
+        "name": "KUKA.PROFINET -/S 6.0",
+        "category": "Robot software",
+        "manufacturer": "KUKA",
+        "use_case": "PROFINET communication with PLCs",
+        "processes": ["Control", "Apply"]
+      },
+      {
+        "id": "200005",
+        "name": "KUKA.GripperSpotTech 5.0",
+        "category": "Robot software",
+        "manufacturer": "KUKA",
+        "use_case": "Enhanced gripper and tool control",
+        "processes": ["Grab", "Apply", "Manipulate"]
+      }
+    ],
+    "kuka_programs": [
+      {
+        "id": "200007",
+        "name": "KUKA main program",
+        "category": "Robot program",
+        "manufacturer": "DEHN - ST",
+        "type": "cell_src",
+        "use_case": "Central control for labeling operations",
+        "processes": ["Apply label"]
+      },
+      {
+        "id": "200021",
+        "name": "UP_Abhol_Topex()",
+        "category": "Robot program",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Label pickup from printer",
+        "processes": ["Pick up and manipulate", "Grab"]
+      },
+      {
+        "id": "200022",
+        "name": "UP_Einleg_DT()",
+        "category": "Robot program",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Precise label positioning and application",
+        "processes": ["Correct position", "Apply label"]
+      },
+      {
+        "id": "200023",
+        "name": "UP_Brush()",
+        "category": "Robot program",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Post-application label pressing",
+        "processes": ["Apply label"]
+      },
+      {
+        "id": "200024",
+        "name": "MoveHome(nHome:IN)",
+        "category": "Robot program",
+        "manufacturer": "DEHN - ST",
+        "use_case": "Safe robot positioning to home",
+        "processes": ["Control"]
+      }
+    ],
+    "ur_applications": [
+      {
+        "id": "200035",
+        "name": "Job_13_Haube_absammeln",
+        "category": "UR Job",
+        "manufacturer": "DEHN - REZ",
+        "use_case": "Depalletizing operations",
+        "processes": ["Palletizing"]
+      },
+      {
+        "id": "200036",
+        "name": "Job_21_vacuum_hoods_pickup",
+        "category": "UR Job",
+        "manufacturer": "DEHN - REZ",
+        "use_case": "Gripper control for hood picking",
+        "processes": ["Grab", "Manipulate"]
+      },
+      {
+        "id": "200039",
+        "name": "Grab_With_Camera.script",
+        "category": "UR Macro",
+        "manufacturer": "DEHN - REZ",
+        "use_case": "Camera-guided component removal",
+        "processes": ["Grab", "Recognize"]
+      },
+      {
+        "id": "200040",
+        "name": "Depalletizing.script",
+        "category": "UR Macro",
+        "manufacturer": "DEHN - REZ",
+        "use_case": "Automated depalletizing via interpolation",
+        "processes": ["Palletizing"]
+      }
+    ]
+  },
+  "printing_systems": [
+    {
+      "id": "200027",
+      "name": "TOPEX printer",
+      "category": "Label printer",
+      "manufacturer": "TOPEX",
+      "specs": "TOPEX 7200/7250 ZEBRA driver",
+      "use_cases": [
+        "Industrial label printing",
+        "Barcode and text production",
+        "Automated labeling integration"
+      ],
+      "description": "Industrial label printer with ZEBRA technology",
+      "processes": ["Print and provide label"]
+    },
+    {
+      "id": "200028",
+      "name": "NL Config - SPS_TCP/IP_NiceLabel",
+      "category": "Printer software",
+      "manufacturer": "Loftware",
+      "specs": "V10.5",
+      "use_cases": [
+        "Label design and configuration",
+        "PLC to printer communication",
+        "Automated label generation"
+      ],
+      "description": "NiceLabel configuration for TCP/IP communication",
+      "processes": ["Print and provide label"]
+    }
+  ],
+  "testing_systems": [
+    {
+      "id": "200039",
+      "name": "Contacting test object",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "use_case": "Electrical contact with test components",
+      "processes": ["Static testing", "Dynamic testing", "Isolation test"]
+    },
+    {
+      "id": "200040",
+      "name": "Hardware PS",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "use_case": "Testing hardware for electrical evaluation",
+      "processes": ["Static testing", "Dynamic testing", "Isolation test"]
+    },
+    {
+      "id": "200041",
+      "name": "Compare PC DMC code",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "use_case": "DMC code verification in testing",
+      "processes": ["Read DMC code", "Evaluate"]
+    },
+    {
+      "id": "Construction kit!B3",
+      "name": "PC payslip comparison",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "use_case": "Documentation comparison",
+      "processes": ["Evaluate"]
+    },
+    {
+      "id": "200043",
+      "name": "PC overall assessment",
+      "category": "Test system",
+      "manufacturer": "DEHN - PT",
+      "use_case": "Comprehensive test result evaluation",
+      "processes": ["Evaluate"]
+    }
+  ],
+  "connectivity": [
+    {
+      "id": "Construction kit!B5",
+      "name": "Connection cable KUKA - PLC 10m",
+      "category": "Connection equipment",
+      "manufacturer": "KUKA",
+      "specs": "10m length",
+      "use_case": "Physical connection between KUKA controller and PLC",
+      "processes": ["Control"]
+    },
+    {
+      "id": "200003",
+      "name": "Connection cable KUKA - PLC 5m",
+      "category": "Connection equipment",
+      "manufacturer": "KUKA",
+      "specs": "5m length",
+      "use_case": "Short-distance KUKA-PLC connection",
+      "processes": ["Control"]
+    },
+    {
+      "id": "200034",
+      "name": "PN interface PLC-UR",
+      "category": "Interface",
+      "manufacturer": "SIEMENS",
+      "specs": "PROFINET protocol",
+      "use_case": "PROFINET connection between SIEMENS PLC and UR robot",
+      "processes": ["Control"]
+    }
+  ],
+  "processes": {
+    "main_processes": [
+      {
+        "id": "100000",
+        "name": "Apply label",
+        "type": "Main process",
+        "feature_classes": ["Press", "Correct", "Apply"],
+        "sub_processes": ["100001", "100002", "100003", "100004", "100005", "100006"]
+      },
+      {
+        "id": "100007",
+        "name": "Insert plug-in part",
+        "type": "Main process"
+      },
+      {
+        "id": "100008",
+        "name": "Check component",
+        "type": "Main process"
+      },
+      {
+        "id": "100011",
+        "name": "Static testing",
+        "type": "Main process"
+      },
+      {
+        "id": "100012",
+        "name": "Dynamic testing",
+        "type": "Main process"
+      },
+      {
+        "id": "100013",
+        "name": "Isolation test",
+        "type": "Main process"
+      },
+      {
+        "id": "100015",
+        "name": "Palletizing",
+        "type": "Main process"
+      }
+    ],
+    "sub_processes": [
+      {
+        "id": "100001",
+        "name": "Print and provide label",
+        "type": "Sub-process",
+        "feature_classes": ["Press", "Provide"]
+      },
+      {
+        "id": "100002",
+        "name": "Pick up and manipulate the label",
+        "type": "Sub-process",
+        "feature_classes": ["Manipulate", "Grab"]
+      },
+      {
+        "id": "100003",
+        "name": "Determine offset",
+        "type": "Sub-process",
+        "feature_classes": ["Control", "Recognize"]
+      },
+      {
+        "id": "100004",
+        "name": "Correct position",
+        "type": "Sub-process",
+        "feature_classes": ["Correct"]
+      },
+      {
+        "id": "100005",
+        "name": "Apply label",
+        "type": "Sub-process",
+        "feature_classes": ["Grab", "Apply"]
+      },
+      {
+        "id": "100006",
+        "name": "Read DMC code",
+        "type": "Sub-process",
+        "feature_classes": ["Recognize", "Evaluate"]
+      }
+    ],
+    "feature_classes": [
+      {
+        "name": "Apply",
+        "description": "Process for applying components or materials",
+        "use_cases": ["Label application", "Adhesive application"]
+      },
+      {
+        "name": "Press",
+        "description": "Process for applying pressure",
+        "use_cases": ["Component assembly", "Label adhesion"]
+      },
+      {
+        "name": "Control",
+        "description": "Process for system management",
+        "use_cases": ["Process management", "Sequence control"]
+      },
+      {
+        "name": "Manipulate",
+        "description": "Process for object handling",
+        "use_cases": ["Component repositioning", "Material handling"]
+      },
+      {
+        "name": "Recognize",
+        "description": "Process for detection",
+        "use_cases": ["Barcode reading", "Pattern recognition"]
+      },
+      {
+        "name": "Grab",
+        "description": "Process for gripping objects",
+        "use_cases": ["Component picking", "Part transfer"]
+      },
+      {
+        "name": "Evaluate",
+        "description": "Process for assessment",
+        "use_cases": ["Quality checking", "Measurement analysis"]
+      },
+      {
+        "name": "Provide",
+        "description": "Process for supplying materials",
+        "use_cases": ["Material supply", "Component provision"]
+      },
+      {
+        "name": "Correct",
+        "description": "Process for position correction",
+        "use_cases": ["Position adjustment", "Alignment correction"]
+      }
+    ]
+  }
+}

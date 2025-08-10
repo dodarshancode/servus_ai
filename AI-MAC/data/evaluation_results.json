@@ -1,0 +1,60 @@
+{
+  "ab_test_results": {
+    "config_1_all-MiniLM-L6-v2": {
+      "precision_at_k": {
+        "1": 0.38461538461538464,
+        "3": 0.1794871794871795,
+        "5": 0.15384615384615385,
+        "10": 0.15384615384615385
+      },
+      "recall_at_k": {
+        "1": 0.2076923076923077,
+        "3": 0.25384615384615383,
+        "5": 0.27692307692307694,
+        "10": 0.27692307692307694
+      },
+      "mrr": 0.40384615384615385,
+      "context_relevance": 0.10769230769230768,
+      "avg_response_time": 2.582341120793269,
+      "total_queries": 13
+    }
+  },
+  "comparison": {
+    "configurations": {
+      "config_1_all-MiniLM-L6-v2": {
+        "mrr": 0.40384615384615385,
+        "precision_at_5": 0.15384615384615385,
+        "recall_at_5": 0.27692307692307694,
+        "context_relevance": 0.10769230769230768,
+        "response_time": 2.582341120793269
+      }
+    },
+    "best_overall": {
+      "config": "config_1_all-MiniLM-L6-v2",
+      "score": 0.25038461538461537
+    },
+    "best_by_metric": {
+      "mrr": {
+        "config": "config_1_all-MiniLM-L6-v2",
+        "value": 0.40384615384615385
+      },
+      "precision_at_5": {
+        "config": "config_1_all-MiniLM-L6-v2",
+        "value": 0.15384615384615385
+      },
+      "recall_at_5": {
+        "config": "config_1_all-MiniLM-L6-v2",
+        "value": 0.27692307692307694
+      },
+      "context_relevance": {
+        "config": "config_1_all-MiniLM-L6-v2",
+        "value": 0.10769230769230768
+      }
+    },
+    "recommendations": [
+      "Overall best configuration: config_1_all-MiniLM-L6-v2",
+      "The best overall configuration also excels at ranking relevance (MRR)",
+      "The best configuration provides excellent contextual relevance"
+    ]
+  }
+}

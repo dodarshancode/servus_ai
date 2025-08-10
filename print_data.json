@@ -1,0 +1,913 @@
+{
+    "id": "200000",
+    "name": "KR 6 R900-2",
+    "category": "robot",
+    "manufacturer": "KUKA",
+    "type": "KR 6 R900-2",
+    "technical_specs": {
+      "load_capacity_kg": 6.0,
+      "range_mm": 900,
+      "net_weight_kg": 55
+    },
+    "use_cases": [
+      "Precision electronics assembly in automation lines",
+      "High-accuracy pick and place operations for small to medium components",
+      "Label application with precise positioning requirements",
+      "Automated adhesive application with consistent path movements",
+      "Quality inspection combined with handling tasks",
+      "Palletizing of lightweight components"
+    ],
+    "description": "A compact 6-axis industrial robot from the KUKA AGILUS series designed for high-speed precision applications. Provides excellent repeatability and is optimized for automation cells where space is limited but precision is essential.",
+    "integration": "Integrates with SIEMENS PLC systems via PROFINET, compatible with vision systems for guided operations.",
+    "processes": ["Apply label", "Pick up and manipulate the label", "Correct position"]
+  }
+  {
+    "id": "Construction kit!B4",
+    "name": "KR 4 R600",
+    "category": "robot",
+    "manufacturer": "KUKA",
+    "type": "KR 4 R600",
+    "technical_specs": {
+      "load_capacity_kg": 4.0,
+      "range_mm":,
+      "net_weight_kg": null
+    },
+    "use_cases": [
+      "Ultra-compact automation cells for small component handling",
+      "Precision assembly of small electronic components",
+      "Intricate parts manipulation in confined spaces",
+      "Label application for smaller products",
+      "Quality inspection of small parts",
+      "Detailed work with limited payload requirements"
+    ],
+    "description": "A small KUKA industrial robot with 4kg payload capacity designed for applications requiring high precision in compact spaces. Ideal for electronics manufacturing and small parts handling.",
+    "integration": "Compatible with SIEMENS PLC systems, can be equipped with compact end-effectors for precision tasks.",
+    "processes": ["Pick up and manipulate the label", "Apply label"]
+  }
+  {
+    "id": "200032",
+    "name": "UR10e",
+    "category": "robot",
+    "manufacturer": "Universal Robots",
+    "type": "UR10e",
+    "technical_specs": {
+      "load_capacity_kg": 12.5,
+      "range_mm": 1300,
+      "net_weight_kg": 33.5
+    },
+    "use_cases": [
+      "Collaborative automation where humans and robots share workspace",
+      "Depalletizing operations for medium-sized components",
+      "Component picking with vision guidance",
+      "Crate and box handling in warehouse automation",
+      "Machine tending with larger components",
+      "Flexible automation of handling tasks without safety fencing"
+    ],
+    "description": "A collaborative robot (cobot) with 10kg payload and 1300mm reach designed for safe human-robot collaboration. Features built-in force sensing and intuitive programming for flexible deployment in various applications.",
+    "integration": "Interfaces with SIEMENS PLCs via PROFINET, supports vision-guided operations through SENSOPART cameras.",
+    "processes": ["Insert plug-in part", "Palletizing"]
+  }
+  {
+    "id": "Construction kit!B5",
+    "name": "Connection cable KUKA - PLC 10m",
+    "category": "Robot equipment (KUKA)",
+    "manufacturer": "KUKA",
+    "type": "SPP connection cable 10m",
+    "technical_specs": {
+      "length_m": 10.0
+    },
+    "use_cases": [
+      "Physical connection between KUKA robot controller and PLC system",
+      "Signal transmission for robot-PLC communication",
+      "Integration of KUKA robots into SIEMENS-controlled automation systems",
+      "Enabling real-time data exchange between robot and central controller"
+    ],
+    "description": "A 10-meter connection cable designed specifically for KUKA robots to establish communication with PLC systems. Enables reliable signal transmission for control and feedback.",
+    "integration": "Used with KUKA robots and SIEMENS PLCs to establish physical connection for control signals.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200003",
+    "name": "Connection cable KUKA - PLC 10m",
+    "category": "Robot equipment (KUKA)",
+    "manufacturer": "KUKA",
+    "type": "SPP connection cable 5m",
+    "technical_specs": {
+      "length_m": 5.0
+    },
+    "use_cases": [
+      "Short-distance connection between KUKA robot controller and PLC",
+      "Signal transmission in compact automation cells",
+      "Integration of KUKA robots into SIEMENS-controlled systems with close proximity",
+      "Enabling real-time data exchange in smaller robot cells"
+    ],
+    "description": "A 5-meter connection cable for KUKA robots to establish communication with PLC systems in compact automation cells where components are positioned closer together.",
+    "integration": "Used with KUKA robots and SIEMENS PLCs for shorter distance connections.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200004",
+    "name": "PROFINET for KUKA",
+    "category": "Robot software (KUKA)",
+    "manufacturer": "KUKA",
+    "type": "KUKA.PRFINET -/S 6.0",
+    "technical_specs": {
+      "protocol": "PROFINET"
+    },
+    "use_cases": [
+      "Real-time communication between KUKA robots and SIEMENS PLCs",
+      "Integration of robots into PROFINET-based automation networks",
+      "Enabling standardized industrial protocol for robot control",
+      "Synchronizing robot operations with overall production process",
+      "Exchanging I/O signals and process data with automation system"
+    ],
+    "description": "Software module that enables KUKA robots to communicate via PROFINET protocol, facilitating integration with SIEMENS PLCs and other automation devices on the same network.",
+    "integration": "Core communication component for KUKA robots in SIEMENS automation environments.",
+    "processes": ["Control", "Apply"]
+  }
+  {
+    "id": "200005",
+    "name": "KUKA tool control",
+    "category": "Robot software (KUKA)",
+    "manufacturer": "KUKA",
+    "type": "KUKA.GripperSpotTech 5.0",
+    "technical_specs": {},
+    "use_cases": [
+      "Precise control of gripping tools attached to KUKA robots",
+      "Specialized handling of labeling tools",
+      "Managing force and position control for delicate operations",
+      "Optimizing tool paths for label application",
+      "Coordinating multiple tool actions in sequence"
+    ],
+    "description": "Software technology package for KUKA robots that provides enhanced control capabilities for grippers, application tools, and specialized end-effectors, particularly focusing on precision handling.",
+    "integration": "Works with KUKA robot controllers and compatible end-effectors.",
+    "processes": ["Grab", "Apply", "Manipulate"]
+  }
+  {
+    "id": "200006",
+    "name": "PLC-KUKA connection package",
+    "category": "Robot equipment (KUKA)",
+    "manufacturer": "KUKA",
+    "technical_specs": {
+      "length_m": null
+    },
+    "use_cases": [
+      "Complete hardware and software solution for KUKA-PLC integration",
+      "Establishing standardized communication between robot and control system",
+      "Implementing industrial automation projects with multiple control systems",
+      "Simplifying setup of robot-PLC communication"
+    ],
+    "description": "A complete connection package containing all necessary hardware and software components to establish communication between KUKA robots and PLC systems. Includes cables, interface modules, and configuration tools.",
+    "integration": "Used between KUKA robot controllers and SIEMENS PLC systems.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200007",
+    "name": "KUKA main program",
+    "category": "Robot software (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "cell_src",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Central control program for KUKA robot operations in label application",
+      "Orchestrating robot movements, tool operations, and process flow",
+      "Managing robot-PLC communication and handshakes",
+      "Coordinating multiple sub-processes in labeling applications",
+      "Main execution program for the robot automation cell"
+    ],
+    "description": "The main control program for KUKA robots that coordinates the overall robot operations in the labeling application. This program calls various subprograms for specific tasks and manages the interaction with the PLC system.",
+    "integration": "Core software component developed in WorkVisual for the KUKA robot controller.",
+    "processes": ["Apply label"]
+  }
+  {
+    "id": "200008",
+    "name": "KUKA_EA_Fred 11 Pal_Rob",
+    "category": "Robot documents (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "Profinet I/O table",
+    "technical_specs": {
+      "contact_person": "KIH/DAA"
+    },
+    "use_cases": [
+      "Mapping I/O signals between KUKA robot and PROFINET network",
+      "Defining signal exchange between robot and PLC",
+      "Configuration reference for robot-PLC communication",
+      "Standardizing control signals for robot operations"
+    ],
+    "description": "Documentation defining the PROFINET I/O signal mapping for KUKA robots in the application system. This table specifies all input/output signals exchanged between the robot and PLC control system.",
+    "integration": "Reference document for configuring PROFINET communication between KUKA robot and SIEMENS PLC.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200020",
+    "name": "Kuka Fkt - Production Plant",
+    "category": "Robot program (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "Editing programs()",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Master production program for KUKA robot in labeling application",
+      "Coordination of production sequences and operations",
+      "Management of production states and transitions",
+      "Error handling and recovery in production environment",
+      "Integration of robot operations with overall production flow"
+    ],
+    "description": "A high-level robot program that manages the production plant operations for the KUKA robot, coordinating various sub-tasks and ensuring proper integration with the production environment.",
+    "integration": "Top-level program that calls other function modules and coordinates with PLC.",
+    "processes": ["Apply label", "Control"]
+  }
+  {
+    "id": "200021",
+    "name": "Kuka Fkt - Pick up label (Topex)",
+    "category": "Robot program (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "UP_Abhol_Topex()",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Specialized robot program for picking up labels from TOPEX printer",
+      "Precise positioning for label retrieval",
+      "Controlled movement sequence for label acquisition",
+      "Coordinated gripper control for label handling",
+      "First step in the label application process"
+    ],
+    "description": "A KUKA robot function program that executes the precise movements and gripper operations required to pick up a label from the TOPEX printer output position.",
+    "integration": "Called by main robot program when a label needs to be retrieved from the printer.",
+    "processes": ["Pick up and manipulate the label", "Grab"]
+  }
+  {
+    "id": "200022",
+    "name": "Kuka Fkt - Align/apply label (Topex)",
+    "category": "Robot program (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "UP_Einleg_DT()",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Precision alignment of label before application",
+      "Positioning label according to camera-detected reference points",
+      "Applying label with correct orientation and position",
+      "Coordinating with vision system for precise placement",
+      "Core function for the label application process"
+    ],
+    "description": "A KUKA robot function program that handles the alignment and application of labels onto products. Uses camera data to ensure precise positioning and applies the label with controlled pressure and motion.",
+    "integration": "Works with vision system data and applies positioning corrections before label application.",
+    "processes": ["Correct position", "Apply label"]
+  }
+  {
+    "id": "200023",
+    "name": "Kuka Fkt - Brush on label (Topex)",
+    "category": "Robot program (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "UP_Brush()",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Post-application pressing/brushing of labels to ensure adhesion",
+      "Removing air bubbles from applied labels",
+      "Ensuring consistent label contact with surface",
+      "Completing label application with finishing step",
+      "Quality assurance for label application"
+    ],
+    "description": "A KUKA robot function program that performs a brushing or pressing motion over an applied label to ensure proper adhesion, remove air bubbles, and create a secure bond with the product surface.",
+    "integration": "Typically called after label application to complete the process.",
+    "processes": ["Apply label"]
+  }
+  {
+    "id": "200024",
+    "name": "Kuka Fkt - Automatic Home Travel",
+    "category": "Robot program (KUKA)",
+    "manufacturer": "DEHN - ST",
+    "type": "MoveHome(nHome:IN)",
+    "technical_specs": {
+      "contact_person": "KIH/DAA",
+      "software": "WorkVisual"
+    },
+    "use_cases": [
+      "Safe robot positioning to home/reference position",
+      "Reset sequence for robot operations",
+      "Initialization and safe position movement",
+      "Recovery position after process completion",
+      "Safe state positioning during error recovery"
+    ],
+    "description": "A KUKA robot function program that moves the robot to a predefined home position, typically used at program start, end, or during error recovery sequences.",
+    "integration": "Called by main program at key points to ensure safe positioning.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200009",
+    "name": "PLC Bib - Evaluate DMC code",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FC Etik Kam DMC",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Processing DMC (Data Matrix Code) information from camera system",
+      "Verification of code readability and content",
+      "Quality control of printed labels via code reading",
+      "Integration of code reading into label application process",
+      "Tracking and traceability through DMC validation"
+    ],
+    "description": "A SIEMENS PLC function block that processes and evaluates Data Matrix Codes read by the vision system. Validates code quality and content against expected parameters.",
+    "integration": "Used with SENSOPART vision system and SIEMENS PLC to process code reading results.",
+    "processes": ["Recognize", "Evaluate", "Read DMC code"]
+  }
+  {
+    "id": "200010",
+    "name": "PLC Bib label type detection",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FC Etik Kam Etik",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Detecting and classifying different label types through vision system",
+      "Validation of correct label selection",
+      "Quality control of label identification",
+      "Process control based on label type",
+      "Error prevention through label verification"
+    ],
+    "description": "A SIEMENS PLC function block that processes camera data to detect and classify different types of labels. Enables the system to verify that the correct label is being used for the current product.",
+    "integration": "Works with SENSOPART vision system and feeds information to robot control logic.",
+    "processes": ["Recognize", "Control"]
+  }
+  {
+    "id": "200011",
+    "name": "SPS Bib - Offset for label",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FC Etik Kam Offset",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Calculation of position offsets for precise label placement",
+      "Processing camera data to determine exact application coordinates",
+      "Compensation for product position variations",
+      "Precision alignment of labels relative to product features",
+      "Dynamic adjustment of robot positioning"
+    ],
+    "description": "A SIEMENS PLC function block that calculates position offsets based on camera data for precise label placement. Enables the system to adapt to variations in product positioning.",
+    "integration": "Processes vision system data and provides position adjustment values to robot control.",
+    "processes": ["Determine offset", "Correct position"]
+  }
+  {
+    "id": "200012",
+    "name": "PLC Bib - Labeling Rob Data Exchange",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FC Etik Rob data exchange",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Data exchange between PLC and robot controller",
+      "Transmitting label positions and parameters to robot",
+      "Communication of process status between systems",
+      "Coordination of label application sequence",
+      "Handshaking between PLC and robot controller"
+    ],
+    "description": "A SIEMENS PLC function block that handles data exchange between the PLC and robot controller for labeling applications. Manages communication of positions, parameters, and status information.",
+    "integration": "Core communication component between SIEMENS PLC and KUKA robot controller.",
+    "processes": ["Control"]
+  }
+  {
+    "id": "200017",
+    "name": "SPS Bib - Print Process",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FB Etik Druck",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "No"
+    },
+    "use_cases": [
+      "Control and monitoring of the label printing process",
+      "Communication with TOPEX printer for print jobs",
+      "Label print queue management",
+      "Print status monitoring and error handling",
+      "Coordination of print timing with overall process"
+    ],
+    "description": "A SIEMENS PLC function block that manages the label printing process, sending print commands to the TOPEX printer and monitoring print status.",
+    "integration": "Controls communication between PLC system and TOPEX printer.",
+    "processes": ["Print and provide label"]
+  }
+  {
+    "id": "200018",
+    "name": "SPS Bib - Expiration Camera",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FB Etik Kam",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "No"
+    },
+    "use_cases": [
+      "Control and configuration of camera system for label inspection",
+      "Management of camera triggers and image acquisition",
+      "Processing camera results and status information",
+      "Camera error handling and recovery",
+      "Coordination of vision system with overall process"
+    ],
+    "description": "A SIEMENS PLC function block that manages the camera system used for label inspection and position detection. Controls camera triggering and processes results.",
+    "integration": "Manages SENSOPART vision system from SIEMENS PLC.",
+    "processes": ["Recognize", "Determine offset"]
+  }
+  {
+    "id": "200019",
+    "name": "PLC Bib - Communication Robot",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FB Etik Rob control, FB Etik Rob handshake, FB Etik Rob job_select",
+    "technical_specs": {
+      "contact_person": "KIH/THP/NBR/...",
+      "version": "V18 Update 3",
+      "library_compliance": "No"
+    },
+    "use_cases": [
+      "Comprehensive robot control from PLC system",
+      "Managing robot job selection based on process requirements",
+      "Handshaking protocol implementation between PLC and robot",
+      "Robot status monitoring and command execution",
+      "Coordination of robot operations within overall process"
+    ],
+    "description": "A set of SIEMENS PLC function blocks that manage comprehensive communication with the robot controller, including control commands, handshaking protocols, and job selection.",
+    "integration": "Core PLC-side components for robot control and communication.",
+    "processes": ["Control", "Apply label"]
+  }
+  {
+    "id": "200013",
+    "name": "Job Label Offset/Determine Offset",
+    "category": "Job (SensoPart)",
+    "manufacturer": "DEHN - ST",
+    "type": "Job label_move",
+    "technical_specs": {
+      "contact_person": "KIH/HAC/NBR",
+      "version": "2.8.2.1",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Vision processing job for determining label positioning offsets",
+      "Edge and feature detection for positioning reference",
+      "Calculating precise coordinates for label placement",
+      "Vision-based correction of robot positioning",
+      "Quality assurance through precise measurement"
+    ],
+    "description": "A SENSOPART vision system job that analyzes images to determine the precise offset for label placement. Identifies reference features and calculates position adjustments.",
+    "integration": "Executed on SENSOPART vision system and provides results to the PLC system.",
+    "processes": ["Determine offset"]
+  }
+  {
+    "id": "200014",
+    "name": "Read job DMC code",
+    "category": "Job (SensoPart)",
+    "manufacturer": "DEHN - ST",
+    "type": "Job DMC_Code read",
+    "technical_specs": {
+      "contact_person": "KIH/HAC/NBR",
+      "version": "2.8.2.1",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Reading and decoding Data Matrix Codes on labels or products",
+      "Verification of code quality and content",
+      "Traceability data acquisition",
+      "Quality control through code validation",
+      "Process control based on code information"
+    ],
+    "description": "A SENSOPART vision system job specifically designed to read and decode Data Matrix Codes from images. Provides decoded content and quality metrics.",
+    "integration": "Executed on SENSOPART vision system and provides results to the PLC system for evaluation.",
+    "processes": ["Read DMC code", "Recognize"]
+  }
+  {
+    "id": "200015",
+    "name": "Detect job label type",
+    "category": "Job (SensoPart)",
+    "manufacturer": "DEHN - ST",
+    "type": "Job_LabelType",
+    "technical_specs": {
+      "contact_person": "KIH/HAC/NBR",
+      "version": "2.8.2.1",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Visual identification and classification of label types",
+      "Verification of correct label selection",
+      "Detection of label orientation and condition",
+      "Process validation through label type confirmation",
+      "Quality control of label before application"
+    ],
+    "description": "A SENSOPART vision system job that analyzes label features to determine the type and classification of the label. Ensures the correct label is used for the product.",
+    "integration": "Executed on SENSOPART vision system and provides results to the PLC system.",
+    "processes": ["Recognize", "Control"]
+  }
+  {
+    "id": "200016",
+    "name": "Apply label job set",
+    "category": "Job set (SensoPart)",
+    "manufacturer": "DEHN - ST",
+    "type": "Apply job label",
+    "technical_specs": {
+      "contact_person": "KIH/HAC/NBR",
+      "version": "2.8.2.1",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Complete vision job set for label application process",
+      "Combining multiple vision tasks for label application",
+      "Comprehensive vision inspection during labeling",
+      "Quality control through multiple vision checks",
+      "Coordinated vision processing for label application"
+    ],
+    "description": "A collection of SENSOPART vision system jobs that work together to support the complete label application process. Includes multiple inspection and detection tasks.",
+    "integration": "Manages multiple vision jobs on the SENSOPART system for the label application process.",
+    "processes": ["Apply label", "Recognize", "Determine offset"]
+  }
+  {
+    "id": "200026",
+    "name": "SENSOPART camera",
+    "category": "Vision sensors",
+    "manufacturer": "SENSOPART",
+    "type": "V 20 C Allround",
+    "technical_specs": {
+      "scope": "professional",
+      "version": "2.10.1.4",
+      "light_color": "White"
+    },
+    "use_cases": [
+      "High-resolution image acquisition for vision processing",
+      "Label position and orientation detection",
+      "DMC code reading and verification",
+      "Feature recognition for position referencing",
+      "Quality inspection of labels and products",
+      "Guided robot positioning for precise operations"
+    ],
+    "description": "A professional vision sensor from SENSOPART designed for industrial automation applications. Features white illumination and high-resolution imaging for precise detection and measurement.",
+    "integration": "Connected to the PLC system and provides image processing results for robot control.",
+    "processes": ["Recognize", "Determine offset", "Read DMC code"]
+  }
+  {
+    "id": "200033",
+    "name": "SENSOPART Robotic Camera",
+    "category": "Vision sensors",
+    "manufacturer": "SENSOPART",
+    "type": "V20-RO-P3-W-N-M2-L",
+    "technical_specs": {
+      "scope": "professional",
+      "resolution": "V20",
+      "light_color": "White"
+    },
+    "use_cases": [
+      "Robot-mounted vision sensing for flexible inspection points",
+      "Mobile inspection of components from multiple angles",
+      "Guided component picking with visual feedback",
+      "In-hand part inspection during manipulation",
+      "Flexible vision positioning for dynamic applications"
+    ],
+    "description": "A specialized robotic vision sensor from SENSOPART designed to be mounted on robot arms. Provides vision capabilities at the point of operation for dynamic inspection and guidance.",
+    "integration": "Mounted on robot arm and communicates with vision processing system.",
+    "processes": ["Recognize", "Grab", "Manipulate"]
+  }
+  {
+    "id": "200041",
+    "name": "Sensopart Job - 4TE hood",
+    "category": "Job (SensoPart)",
+    "manufacturer": "DEHN - REZ",
+    "type": "Job 4TE_Haube",
+    "technical_specs": {
+      "contact_person": "REZ"
+    },
+    "use_cases": [
+      "Vision inspection job for 4TE hood components",
+      "Position detection of hood components for picking",
+      "Quality inspection of hood parts",
+      "Guided picking of hood components",
+      "Feature verification of 4TE hoods"
+    ],
+    "description": "A SENSOPART vision system job specifically configured to detect and inspect 4TE hood components. Used for quality verification and position guidance.",
+    "integration": "Executed on SENSOPART vision system for component handling applications.",
+    "processes": ["Recognize", "Check component"]
+  }
+  {
+    "id": "200027",
+    "name": "TOPEX printer",
+    "category": "label printer",
+    "manufacturer": "TOPEX",
+    "type": "TOPEX 7200/7250 ZEBRA driver",
+    "technical_specs": {
+      "contact_person": "ZEA/NBR",
+      "version": "7200/7250"
+    },
+    "use_cases": [
+      "Industrial label printing for automation",
+      "High-quality barcode and text label production",
+      "Integration with automated labeling systems"
+    ],
+    "description": "Industrial label printer with ZEBRA printing technology for automated labeling applications."
+  }
+  {
+    "id": "200028",
+    "name": "NL Config - SPS_TCP/IP_NiceLabel",
+    "category": "NiceLabel",
+    "manufacturer": "Loftware",
+    "type": "SPS_TCP/IP_FRED",
+    "technical_specs": {
+      "contact_person": "ZEA/NBR/LWA",
+      "driver_version": "V10.5",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Label design and printing configuration",
+      "PLC to printer communication setup",
+      "Automated label generation from PLC data"
+    ],
+    "description": "Configuration for NiceLabel software enabling TCP/IP communication between PLC and printing system."
+  }
+  {
+    "id": "200025",
+    "name": "SIEMENS CPU",
+    "category": "Hardware PLC",
+    "manufacturer": "SIEMENS",
+    "type": "CPU 1516-3 PN/DP",
+    "technical_specs": {
+      "protocol": "PROFINET",
+      "software": "Siemens TIA Portal"
+    },
+    "use_cases": [
+      "Central control of automation systems",
+      "High-speed process synchronization",
+      "Communication gateway between robot and peripherals"
+    ],
+    "description": "Advanced SIEMENS programmable logic controller with PROFINET and PROFIBUS interfaces for industrial automation."
+  }
+  {
+    "id": "Construction kit!B3",
+    "name": "SIEMENS CPU",
+    "category": "Hardware PLC",
+    "manufacturer": "SIEMENS",
+    "type": "CPU 1515-2 PN",
+    "technical_specs": {"contact_person": "KIH"},
+    "use_cases": [
+      "Control of medium-complexity automation systems",
+      "Coordinating robot operations with peripherals",
+      "Process monitoring and control"
+    ],
+    "description": "Mid-range SIEMENS PLC with PROFINET interface for industrial automation control."
+  }
+  {
+    "id": "Multiple",
+    "name": "PLC Data Types Collection",
+    "category": "PLC data type (SIEMENS)",
+    "manufacturer": "DEHN-ST/SIEMENS",
+    "types": ["type Read_Job", "type Read Status_SPS", "type Read_Test_Characteristics", 
+              "type Write_Status_PS", "type UR Output/Input Register"],
+    "technical_specs": {
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Structured data exchange between system components",
+      "Standardized communication interfaces",
+      "Type-safe data handling in automation systems"
+    ],
+    "description": "Collection of PLC data types for structured communication between system components."
+  }
+  {
+    "id": "Multiple",
+    "name": "PLC Data Blocks Collection",
+    "category": "PLC data block (SIEMENS)",
+    "manufacturer": "SIEMENS/DEHN-ST",
+    "types": ["DB Station_PS", "DB Rob Info", "DB Rob Inputs", "DB Rob Outputs"],
+    "technical_specs": {
+      "contact_person": "THP/NBR/JWA",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Data storage for automation processes",
+      "Interface between PLC and robot systems",
+      "Parameter management for testing procedures"
+    ],
+    "description": "SIEMENS PLC data blocks for storing process data and parameters in automation applications."
+  }
+  {
+    "id": "200035",
+    "name": "Static test procedure",
+    "category": "PLC module (SIEMENS)",
+    "manufacturer": "DEHN - ST",
+    "type": "FB Pruef_stat",
+    "technical_specs": {
+      "contact_person": "NBR/JWA",
+      "version": "V18 Update 3",
+      "library_compliance": "Yes"
+    },
+    "use_cases": [
+      "Execution of static electrical tests on components",
+      "Test sequence control and coordination",
+      "Test result evaluation and reporting"
+    ],
+    "description": "SIEMENS PLC function block for controlling static electrical testing procedures."
+  }
+  {
+    "id": "200039",
+    "name": "Contacting test object",
+    "category": "Test system",
+    "manufacturer": "DEHN - PT",
+    "type": "Test system",
+    "technical_specs": {"contact_person": "DEHN PT"},
+    "use_cases": [
+      "Electrical contact with test components",
+      "Test probe positioning and control",
+      "Secure connection for electrical testing"
+    ],
+    "description": "System for establishing reliable electrical contact with components during testing."
+  }
+  {
+    "id": "200040",
+    "name": "Hardware PS",
+    "category": "Test system",
+    "manufacturer": "DEHN - PT",
+    "type": "Test system",
+    "technical_specs": {"contact_person": "DEHN PT"},
+    "use_cases": [
+      "Testing hardware for electrical components",
+      "Physical test equipment infrastructure",
+      "Test signal generation and measurement"
+    ],
+    "description": "Hardware testing system for electrical performance evaluation of components."
+  }
+  {
+    "id": "Multiple",
+    "name": "Tester Control Systems",
+    "category": "Test system",
+    "manufacturer": "DEHN - PT",
+    "type": "Tester Control",
+    "technical_specs": {"contact_person": "AW/JWA", "software":},
+    "use_cases": [
+      "DMC code verification in testing",
+      "Payslip/documentation comparison",
+      "Overall test result assessment and decision",
+      "Quality control and verification"
+    ],
+    "description": "Control systems for various testing operations including DMC verification and overall assessment."
+  }
+  {
+    "id": "200034",
+    "name": "PN interface PLC-UR",
+    "category": "interface",
+    "manufacturer": "SIEMENS",
+    "type": "PROFINET",
+    "technical_specs": {"protocol": "PROFINET"},
+    "use_cases": [
+      "Communication between SIEMENS PLC and UR robot",
+      "Real-time data exchange for robot control",
+      "Standardized industrial network integration"
+    ],
+    "description": "PROFINET interface for connecting Universal Robots to SIEMENS PLC systems."
+  }
+  {
+    "id": "Multiple",
+    "name": "UR Jobs Collection",
+    "category": "Job (UR)",
+    "manufacturer": "DEHN - REZ",
+    "types": ["Job_13_Haube_absammeln", "Job_21_vacuum_hoods_pickup", "Job_04_Get_a_full_box"],
+    "technical_specs": {"contact_person": "REZ"},
+    "use_cases": [
+      "Depalletizing operations with UR robots",
+      "Gripper control for component picking",
+      "Box and crate handling automation",
+      "Component storage management"
+    ],
+    "description": "Collection of Universal Robots job programs for specific handling tasks."
+  }
+  {
+    "id": "Multiple",
+    "name": "UR Macros Collection",
+    "category": "Macro(UR)",
+    "manufacturer": "DEHN - REZ",
+    "types": ["Grab_With_Camera.script", "Depalletizing.script"],
+    "technical_specs": {"contact_person": "REZ"},
+    "use_cases": [
+      "Camera-guided component removal",
+      "Automated depalletizing via position interpolation",
+      "Vision-integrated robot movement"
+    ],
+    "description": "Script macros for Universal Robots enabling advanced functionality like vision guidance."
+  }
+  {
+    "feature_classes": [
+      {
+        "name": "Apply",
+        "description": "Process feature for applying components or materials to targets",
+        "use_cases": ["Label application", "Adhesive application", "Component placement"]
+      },
+      {
+        "name": "Press",
+        "description": "Process feature for applying pressure to components",
+        "use_cases": ["Component assembly", "Label adhesion", "Material forming"]
+      },
+      {
+        "name": "Control",
+        "description": "Process feature for managing system operation",
+        "use_cases": ["Process management", "Sequence control", "System coordination"]
+      },
+      {
+        "name": "Manipulate",
+        "description": "Process feature for object manipulation",
+        "use_cases": ["Component repositioning", "Object rotation", "Material handling"]
+      },
+      {
+        "name": "Recognize",
+        "description": "Process feature for detection and identification",
+        "use_cases": ["Barcode reading", "Pattern recognition", "Component identification"]
+      },
+      {
+        "name": "Grab",
+        "description": "Process feature for gripping and holding objects",
+        "use_cases": ["Component picking", "Secure holding during operations", "Part transfer"]
+      },
+      {
+        "name": "Evaluate",
+      "description": "Process for assessment",
+      "use_cases": ["Quality checking", "Measurement analysis"]
+    }
+  ]
+}
+{
+    "processes": [
+      {
+        "id": "100000",
+        "name": "Apply label",
+        "type": "Main process",
+        "feature_classes": ["Press", "Correct", "Apply"],
+        "sub_processes": ["100001", "100002", "100003", "100004", "100005", "100006"]
+      },
+      {
+        "id": "100001",
+        "name": "Print and provide label",
+        "type": "Sub-process",
+        "feature_classes": ["Press", "Provide"],
+        "components": ["TOPEX printer", "NiceLabel", "SPS Bib - Print Process"]
+      },
+      {
+        "id": "100002",
+        "name": "Pick up and manipulate the label",
+        "type": "Sub-process",
+        "feature_classes": ["Manipulate", "Grab"],
+        "components": ["KR 6 R900-2", "KR 4 R600", "Kuka Fkt - Pick up label"]
+      },
+      {
+        "id": "100003",
+        "name": "Determine offset",
+        "type": "Sub-process",
+        "feature_classes": ["Control", "Recognize"],
+        "components": ["SENSOPART camera", "SPS Bib - Offset for label", "Job Label Offset/Determine Offset"]
+      },
+      {
+        "id": "100004",
+        "name": "Correct position",
+        "type": "Sub-process",
+        "feature_classes": ["Correct"],
+        "components": ["Kuka Fkt - Align/apply label", "FC Etik Kam Offset"]
+      },
+      {
+        "id": "100005",
+        "name": "Apply label",
+        "type": "Sub-process",
+        "feature_classes": ["Grab", "Apply"],
+        "components": ["KR 6 R900-2", "Kuka Fkt - Align/apply label", "Kuka Fkt - Brush on label"]
+      },
+      {
+        "id": "100006",
+        "name": "Read DMC code",
+        "type": "Sub-process",
+        "feature_classes": ["Recognize", "Evaluate"],
+        "components": ["SENSOPART camera", "Read job DMC code", "PLC Bib - Evaluate DMC code"]
+      }
+    ]
+  }

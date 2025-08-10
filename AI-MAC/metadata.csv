@@ -1,0 +1,29 @@
+Process type,Feature classes,Component category,Manufacturer,Component category,Property 1,Property 2,Property 3
+Main process,Apply,robot,KUKA,robot,Load capacity [kg],Range [mm],Net weight [kg]
+Sub-process,Provide,2D camera system,FANUC,Robot equipment (KUKA),Length [m],,
+,Press,3D camera system,STAUBLI,PLC module (SIEMENS),contact person,version,Library compliance
+,Control,cylinder,SENSOPART,Job set (SensoPart),contact person,version,
+,Manipulate,axis,DI-SORIC,Job (SensoPart),contact person,version,
+,Recognize,Optical sensor,SICK,Job set (Keyence),contact person,version,
+,Grab,Robot software (KUKA),IFM,Job (Keyence),contact person,version,
+,User interface,Robot program (KUKA),SIEMENS,Robot program (KUKA),contact person,software,
+,Function UR,Robot equipment (KUKA),TOPEX,Robot documents (KUKA),contact person,resolution,Light color
+,Correct,Robot documents (KUKA),DEHN,,Scope,Application,
+,Evaluate,PLC module (SIEMENS),DEHN - ST,,protocol,,
+,,Job set (SensoPart),DEHN - PT,NL Config,contact person,Driver version,
+,,Job (SensoPart),Universal Robots,Optical sensor,reach,Connection,Light type
+,,Job set (Keyence),DEHN - REZ,Mechanical connection,Position,Orientation,
+,,Job (Keyence),,Pneumatic system,Type,Fastening,
+,,Test system,,Gripper/Suction cup,workpiece,Robot type,Additional function
+,,Hardware PLC,,,,,
+,,Vision sensors,,,,,
+,,label printer,,,,,
+,,interface,,,,,
+,,NiceLabel,,,,,
+,,Job (UR),,,,,
+,,PLC data type (SIEMENS),,,,,
+,,Macro(UR),,,,,
+,,PLC data block (SIEMENS),,,,,
+,,Mechanical connection,,,,,
+,,Pneumatic system,,,,,
+,,Gripper/Suction cup,,,,,

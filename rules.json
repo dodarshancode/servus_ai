@@ -1,0 +1,517 @@
+{
+"schema_version": "1.0",
+"description": "Constraint model for modular production solutions (labeling/FRED pattern). Ready for CP-SAT/SAT/CSP and rule-engine compilation.",
+"domain": {
+"entities": {
+"Process": {
+"keys": ["id"],
+"attrs": ["name", "type", "feature_class_1", "feature_class_2", "feature_class_3", "constraints", "parent_process_id"]
+},
+"Role": {
+"keys": ["id"],
+"attrs": ["name", "description"]
+},
+"Component": {
+"keys": ["id"],
+"attrs": [
+"name", "category", "manufacturer", "version", "library_conform", "software_stack",
+"protocols", "role_affinity", "compatible_robot_models", "compatible_plc_models",
+"mounts", "power_requirements", "notes"
+]
+}
+},
+"vocabularies": {
+"process_types": ["Hauptprozess", "Teilprozess"],
+"categories": [
+"PLC_HARDWARE",
+"SPS_BLOCK",
+"ROBOT",
+"ROBOT_OPTION",
+"ROBOT_PROGRAM",
+"VISION_SENSOR",
+"VISION_JOB",
+"VISION_JOBSET",
+"PRINTER",
+"PRINT_SOFTWARE",
+"MECHANICAL_MOUNT",
+"PNEUMATICS",
+"CABLE_KIT",
+"INTERFACE_PACKAGE",
+"SENSOR_IO_LINK",
+"DATA_TYPE",
+"DATA_BLOCK"
+],
+"protocols": ["PROFINET", "TCP_IP"],
+"manufacturers": ["SIEMENS", "KUKA", "SENSOPART", "TOPEX", "DEHN", "IFM"],
+"software_stacks": ["TIA_V18_UPD3", "KUKA_WorkVisual", "SensoPart_2.10.1.4", "NiceLabel_10.5"],
+"boolean": ["true", "false"]
+}
+},
+
+"solution_template": {
+"roles": [
+{ "id": "ROLE.PLC", "name": "PLC/Control", "description": "Cell control PLC and required SPS blocks" },
+{ "id": "ROLE.PRINT", "name": "Printing/Provision", "description": "Label printer and print orchestration" },
+{ "id": "ROLE.VISION_OFFSET", "name": "Vision Offset", "description": "Camera and jobs to compute offset" },
+{ "id": "ROLE.ROBOT", "name": "Robot Handling", "description": "Robot, options, programs, end-effector" },
+{ "id": "ROLE.QA_DMC", "name": "DMC QA", "description": "Vision DMC read and evaluation" },
+{ "id": "ROLE.INTEGRATION", "name": "PLC-Robot-Vision Integration", "description": "Handshake, data exchange, interfaces" }
+],
+"role_cardinalities": [
+{ "role_id": "ROLE.PLC", "min": 1, "max": 1 },
+{ "role_id": "ROLE.PRINT", "min": 0, "max": 1 },
+{ "role_id": "ROLE.VISION_OFFSET", "min": 0, "max": 1 },
+{ "role_id": "ROLE.ROBOT", "min": 0, "max": 1 },
+{ "role_id": "ROLE.QA_DMC", "min": 0, "max": 1 },
+{ "role_id": "ROLE.INTEGRATION", "min": 1, "max": 1 }
+]
+},
+
+"components": [
+{
+"id": "PLC.SIEMENS.CPU1516_3PNDP",
+"name": "SIEMENS CPU 1516-3 PN/DP",
+"category": "PLC_HARDWARE",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"protocols": ["PROFINET"],
+"role_affinity": ["ROLE.PLC"],
+"compatible_robot_models": [],
+"compatible_plc_models": [],
+"mounts": [],
+"power_requirements": {},
+"notes": "Primary PLC hardware for cell"
+},
+{
+"id": "ROBOT.KUKA.KR4_R600",
+"name": "KUKA KR 4 R600",
+"category": "ROBOT",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"protocols": ["PROFINET"],
+"role_affinity": ["ROLE.ROBOT"],
+"compatible_robot_models": ["KR4_R600"],
+"compatible_plc_models": ["CPU1516_3PNDP"],
+"mounts": [],
+"power_requirements": {},
+"notes": "Preferred robot for label end-effector"
+},
+{
+"id": "ROBOT.KUKA.PROFINET_OPTION",
+"name": "KUKA PROFINET Option",
+"category": "ROBOT_OPTION",
+"manufacturer": "KUKA",
+"version": "6.0",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"protocols": ["PROFINET"],
+"role_affinity": ["ROLE.ROBOT", "ROLE.INTEGRATION"],
+"notes": "Mandatory if robot communicates via PROFINET"
+},
+{
+"id": "ROBOT.KUKA.PRG.BEARB",
+"name": "KUKA Program: Bearbeitungsprogramme()",
+"category": "ROBOT_PROGRAM",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"role_affinity": ["ROLE.ROBOT"]
+},
+{
+"id": "ROBOT.KUKA.PRG.UP_ABHOL_TOPEX",
+"name": "KUKA Program: UP_Abhol_Topex()",
+"category": "ROBOT_PROGRAM",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"role_affinity": ["ROLE.ROBOT", "ROLE.PRINT"]
+},
+{
+"id": "ROBOT.KUKA.PRG.UP_EINLEG_DT",
+"name": "KUKA Program: UP_Einleg_DT()",
+"category": "ROBOT_PROGRAM",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"role_affinity": ["ROLE.ROBOT"]
+},
+{
+"id": "ROBOT.KUKA.PRG.UP_BUERSTEN",
+"name": "KUKA Program: UP_Buersten()",
+"category": "ROBOT_PROGRAM",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"role_affinity": ["ROLE.ROBOT"]
+},
+{
+"id": "ROBOT.KUKA.PRG.MOVE_HOME",
+"name": "KUKA Program: MoveHome()",
+"category": "ROBOT_PROGRAM",
+"manufacturer": "KUKA",
+"version": "WorkVisual",
+"library_conform": true,
+"software_stack": ["KUKA_WorkVisual"],
+"role_affinity": ["ROLE.ROBOT"]
+},
+{
+"id": "EOAT.LABEL.SUCTION_DG",
+"name": "Label Suction Tool DG w/ Brush",
+"category": "MECHANICAL_MOUNT",
+"manufacturer": "DEHN",
+"version": "1.0",
+"library_conform": true,
+"role_affinity": ["ROLE.ROBOT"],
+"compatible_robot_models": ["KR4_R600"],
+"mounts": ["RobotFlange_ISO9409-1-50-4-M6"],
+"notes": "End-effector specifically for labels"
+},
+{
+"id": "PNEUMATIC.VACUUM.ROBOT",
+"name": "Vacuum Generation for Robot EOAT",
+"category": "PNEUMATICS",
+"manufacturer": "DEHN",
+"version": "1.0",
+"library_conform": true,
+"role_affinity": ["ROLE.ROBOT"],
+"notes": "Required utility for suction end-effector"
+},
+{
+"id": "PRINTER.TOPEX.7200",
+"name": "TOPEX Label Printer 7200/7250",
+"category": "PRINTER",
+"manufacturer": "TOPEX",
+"version": "10.x",
+"library_conform": true,
+"protocols": ["TCP_IP"],
+"role_affinity": ["ROLE.PRINT"]
+},
+{
+"id": "PRINT_SW.NICELABEL.CONFIG",
+"name": "NiceLabel Config SPS_TCP/IP_FRED",
+"category": "PRINT_SOFTWARE",
+"manufacturer": "TOPEX",
+"version": "NiceLabel_10.5",
+"library_conform": true,
+"software_stack": ["NiceLabel_10.5"],
+"role_affinity": ["ROLE.PRINT", "ROLE.PLC"]
+},
+{
+"id": "VISION.SENSOPART.V20C_ALLROUND",
+"name": "SensoPart V20 C Allround",
+"category": "VISION_SENSOR",
+"manufacturer": "SENSOPART",
+"version": "SensoPart_2.10.1.4",
+"library_conform": true,
+"software_stack": ["SensoPart_2.10.1.4"],
+"role_affinity": ["ROLE.VISION_OFFSET", "ROLE.QA_DMC"]
+},
+{
+"id": "VISION.JOB.OFFSET",
+"name": "Job: Etikett_versetzen",
+"category": "VISION_JOB",
+"manufacturer": "SENSOPART",
+"version": "2.8.2.1",
+"library_conform": true,
+"role_affinity": ["ROLE.VISION_OFFSET"]
+},
+{
+"id": "VISION.JOB.DMC_READ",
+"name": "Job: DMC_Code_lesen",
+"category": "VISION_JOB",
+"manufacturer": "SENSOPART",
+"version": "2.8.2.1",
+"library_conform": true,
+"role_affinity": ["ROLE.QA_DMC"]
+},
+{
+"id": "VISION.JOBSET.LABEL",
+"name": "Jobsatz: Etikett_applizieren",
+"category": "VISION_JOBSET",
+"manufacturer": "SENSOPART",
+"version": "2.8.2.1",
+"library_conform": true,
+"role_affinity": ["ROLE.VISION_OFFSET", "ROLE.QA_DMC"]
+},
+{
+"id": "SPS.FB.NICELABEL",
+"name": "SPS FB: NiceLabel",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.PRINT"]
+},
+{
+"id": "SPS.FB.PS_COM",
+"name": "SPS FB: PS_COM",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.PRINT"]
+},
+{
+"id": "SPS.FC.CAM_OFFSET",
+"name": "SPS FC: Etik_Kam_Versatz",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.VISION_OFFSET"]
+},
+{
+"id": "SPS.FC.CAM_DMC",
+"name": "SPS FC: Etik_Kam_DMC",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.QA_DMC"]
+},
+{
+"id": "SPS.FC.ROBOT_DATA_EXCH",
+"name": "SPS FC: Etik_Rob_Datenaustausch",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.INTEGRATION"]
+},
+{
+"id": "SPS.FB.ROBOT_HANDSHAKE",
+"name": "SPS FB: Robot Handshake/Job Select",
+"category": "SPS_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"software_stack": ["TIA_V18_UPD3"],
+"role_affinity": ["ROLE.PLC", "ROLE.INTEGRATION"]
+},
+{
+"id": "SPS.DT.JOB_DATA",
+"name": "SPS Datatype: Job/Order Data",
+"category": "DATA_TYPE",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"role_affinity": ["ROLE.PLC", "ROLE.PRINT", "ROLE.INTEGRATION"]
+},
+{
+"id": "SPS.DB.STATION_PS",
+"name": "SPS DB: Station_PS",
+"category": "DATA_BLOCK",
+"manufacturer": "SIEMENS",
+"version": "TIA_V18_UPD3",
+"library_conform": true,
+"role_affinity": ["ROLE.PLC", "ROLE.PRINT"]
+},
+{
+"id": "MECH.MOUNT.PRINTER",
+"name": "Mechanical Mount: TOPEX Printer",
+"category": "MECHANICAL_MOUNT",
+"manufacturer": "DEHN",
+"version": "1.0",
+"library_conform": true,
+"role_affinity": ["ROLE.PRINT"]
+},
+{
+"id": "MECH.MOUNT.CAMERA",
+"name": "Mechanical Mount: Camera",
+"category": "MECHANICAL_MOUNT",
+"manufacturer": "DEHN",
+"version": "1.0",
+"library_conform": true,
+"role_affinity": ["ROLE.VISION_OFFSET", "ROLE.QA_DMC"]
+},
+{
+"id": "INTEGRATION.CABLE_KIT.SPS_KUKA",
+"name": "Cable/Interface Kit SPS-KUKA",
+"category": "INTERFACE_PACKAGE",
+"manufacturer": "DEHN",
+"version": "1.0",
+"library_conform": true,
+"role_affinity": ["ROLE.INTEGRATION"]
+}
+],
+
+"constraints": {
+"hard": [
+{ "id": "CARD.PLC.EXACTLY_ONE", "type": "cardinality", "selector": { "category": "PLC_HARDWARE" }, "min": 1, "max": 1 },
+  { "id": "CARD.ROBOT.AT_MOST_ONE", "type": "cardinality", "selector": { "category": "ROBOT" }, "min": 0, "max": 1 },
+  { "id": "CARD.VISION_SENSOR.AT_MOST_ONE", "type": "cardinality", "selector": { "category": "VISION_SENSOR" }, "min": 0, "max": 1 },
+  { "id": "CARD.PRINTER.AT_MOST_ONE", "type": "cardinality", "selector": { "category": "PRINTER" }, "min": 0, "max": 1 },
+
+  { "id": "DEP.ROBOT.REQUIRES.PROFINET", "type": "implies",
+    "if_any": [{ "component_id": "ROBOT.KUKA.KR4_R600" }],
+    "then_all": [
+      { "component_id": "ROBOT.KUKA.PROFINET_OPTION" },
+      { "component_id": "SPS.FB.ROBOT_HANDSHAKE" },
+      { "component_id": "SPS.FC.ROBOT_DATA_EXCH" }
+    ]
+  },
+
+  { "id": "DEP.ROBOT.REQUIRES.ROBOT_PROGRAMS", "type": "implies",
+    "if_any": [{ "category": "ROBOT" }],
+    "then_all": [
+      { "component_id": "ROBOT.KUKA.PRG.BEARB" },
+      { "component_id": "ROBOT.KUKA.PRG.UP_ABHOL_TOPEX" },
+      { "component_id": "ROBOT.KUKA.PRG.UP_EINLEG_DT" },
+      { "component_id": "ROBOT.KUKA.PRG.UP_BUERSTEN" },
+      { "component_id": "ROBOT.KUKA.PRG.MOVE_HOME" }
+    ]
+  },
+
+  { "id": "DEP.ROBOT.REQUIRES_EOAT_AND_PNEUMATICS", "type": "implies",
+    "if_any": [{ "category": "ROBOT" }],
+    "then_all": [
+      { "component_id": "EOAT.LABEL.SUCTION_DG" },
+      { "component_id": "PNEUMATIC.VACUUM.ROBOT" }
+    ]
+  },
+
+  { "id": "DEP.ROBOT_EOAT.MODEL_COMPAT", "type": "compatibility",
+    "selector_a": { "component_id": "ROBOT.KUKA.KR4_R600" },
+    "selector_b": { "component_id": "EOAT.LABEL.SUCTION_DG" },
+    "predicate": "robot_model in eoat.compatible_robot_models"
+  },
+
+  { "id": "DEP.PRINTER.REQUIRES.NICELABEL_AND_SPS", "type": "implies",
+    "if_any": [{ "category": "PRINTER" }],
+    "then_all": [
+      { "component_id": "PRINT_SW.NICELABEL.CONFIG" },
+      { "component_id": "SPS.FB.NICELABEL" },
+      { "component_id": "SPS.FB.PS_COM" },
+      { "component_id": "SPS.DT.JOB_DATA" },
+      { "component_id": "SPS.DB.STATION_PS" },
+      { "component_id": "MECH.MOUNT.PRINTER" }
+    ]
+  },
+
+  { "id": "DEP.VISION_OFFSET.REQUIRES.CAMERA_AND_JOB", "type": "implies",
+    "if_any": [{ "role": "ROLE.VISION_OFFSET" }],
+    "then_all": [
+      { "component_id": "VISION.SENSOPART.V20C_ALLROUND" },
+      { "component_id": "VISION.JOB.OFFSET" },
+      { "component_id": "VISION.JOBSET.LABEL" },
+      { "component_id": "SPS.FC.CAM_OFFSET" },
+      { "component_id": "MECH.MOUNT.CAMERA" }
+    ]
+  },
+
+  { "id": "DEP.QA_DMC.REQUIRES.CAMERA_AND_DMC_JOB", "type": "implies",
+    "if_any": [{ "role": "ROLE.QA_DMC" }],
+    "then_all": [
+      { "component_id": "VISION.SENSOPART.V20C_ALLROUND" },
+      { "component_id": "VISION.JOB.DMC_READ" },
+      { "component_id": "SPS.FC.CAM_DMC" },
+      { "component_id": "MECH.MOUNT.CAMERA" }
+    ]
+  },
+
+  { "id": "NET.PROFINET.END_TO_END", "type": "compatibility",
+    "selector_a": { "component_id": "PLC.SIEMENS.CPU1516_3PNDP" },
+    "selector_b": { "component_id": "ROBOT.KUKA.KR4_R600" },
+    "predicate": "PROFINET in plc.protocols AND PROFINET in robot.protocols"
+  },
+
+  { "id": "VERS.SPS.UNIFIED_TIA_V18_UPD3", "type": "forall",
+    "scope": { "category": "SPS_BLOCK" },
+    "predicate": "version == 'TIA_V18_UPD3'"
+  },
+
+  { "id": "VERS.ROBOT.WORKVISUAL", "type": "forall",
+    "scope": { "category": "ROBOT_PROGRAM" },
+    "predicate": "'KUKA_WorkVisual' in software_stack"
+  },
+
+  { "id": "VERS.VISION.CAMERA_JOB_COMPAT", "type": "implies",
+    "if_any": [{ "component_id": "VISION.SENSOPART.V20C_ALLROUND" }],
+    "then_all": [
+      { "predicate": "component('VISION.JOB.OFFSET').version in ['2.8.2.1']" },
+      { "predicate": "component('VISION.JOB.DMC_READ').version in ['2.8.2.1']" }
+    ]
+  },
+
+  { "id": "ROLE_COVERAGE.MINIMAL",
+    "type": "role_coverage",
+    "roles_required": ["ROLE.PLC", "ROLE.INTEGRATION"],
+    "roles_optional": ["ROLE.PRINT", "ROLE.VISION_OFFSET", "ROLE.ROBOT", "ROLE.QA_DMC"]
+  }
+],
+
+"soft": [
+  { "id": "OBJ.PREFER_LIBRARY_CONFORM", "type": "preference",
+    "selector": { "category_in": ["SPS_BLOCK", "VISION_JOB", "VISION_JOBSET", "ROBOT_PROGRAM", "PRINT_SOFTWARE"] },
+    "predicate": "library_conform == true",
+    "weight": 5
+  },
+
+  { "id": "OBJ.MINIMIZE_COMPONENT_COUNT", "type": "preference",
+    "selector": { "category_in": ["SPS_BLOCK", "VISION_JOB", "ROBOT_PROGRAM", "DATA_BLOCK", "DATA_TYPE", "INTERFACE_PACKAGE"] },
+    "predicate": "selected == true",
+    "weight": -1
+  },
+
+  { "id": "OBJ.MINIMIZE_VENDOR_SPREAD", "type": "global_metric",
+    "metric": "distinct_manufacturers_selected",
+    "weight": -2
+  },
+
+  { "id": "OBJ.PREFER_STANDARD_INTERFACE_PACKAGE", "type": "preference",
+    "selector": { "component_id": "INTEGRATION.CABLE_KIT.SPS_KUKA" },
+    "predicate": "selected == true",
+    "weight": 2
+  }
+]
+},
+
+"process_bindings": {
+"100001": { "name": "Print & Provide Label", "roles_active": ["ROLE.PLC", "ROLE.PRINT", "ROLE.INTEGRATION"] },
+"100002": { "name": "Pick Up & Manipulate Label", "roles_active": ["ROLE.ROBOT", "ROLE.INTEGRATION", "ROLE.PLC"] },
+"100003": { "name": "Determine Offset", "roles_active": ["ROLE.VISION_OFFSET", "ROLE.INTEGRATION", "ROLE.PLC"] },
+"100004": { "name": "Correct Position", "roles_active": ["ROLE.ROBOT", "ROLE.VISION_OFFSET", "ROLE.INTEGRATION", "ROLE.PLC"] },
+"100005": { "name": "Apply Label", "roles_active": ["ROLE.ROBOT", "ROLE.INTEGRATION", "ROLE.PLC"] },
+"100006": { "name": "Read DMC Code", "roles_active": ["ROLE.QA_DMC", "ROLE.INTEGRATION", "ROLE.PLC"] }
+},
+
+"solver_hints": {
+"variable_model": {
+"component_vars": "binary_per_component",
+"role_vars": "binary_per_role"
+},
+"compilation": [
+"cardinality -> linear constraints",
+"implies -> x_if <= x_then for components; for multi-then, chain constraints",
+"compatibility (predicate) -> big-M or reified constraints; or prefilter candidates in rules layer",
+"forall/version -> prefilter domain or hard constraint equality",
+"role_coverage -> sum(components fulfilling role r) >= 1 if role active"
+],
+"objective": {
+"lexicographic": [
+"feasibility",
+"maximize sum(weight_i * select_i) for soft constraints and preferences",
+"minimize total_selected_components",
+"minimize distinct_manufacturers_selected"
+]
+},
+"explanations": {
+"collect_rules": true,
+"expose_binding": true,
+"trace_dependencies": true
+}
+}
+}
